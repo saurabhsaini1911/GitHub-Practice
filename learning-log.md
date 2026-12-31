@@ -11,3 +11,4 @@
 ## Goal
 
 Improve my programming and problem-solving skills.
+Next goal: Learn DSA and Python.
