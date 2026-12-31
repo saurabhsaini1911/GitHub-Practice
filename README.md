@@ -15,3 +15,5 @@ This repository contains my C programming practice.
 
 I am a BTech CSE student learning programming
 and improving my problem-solving skills.
+# GitHub-Practice
+My programming learning journey
